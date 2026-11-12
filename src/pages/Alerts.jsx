@@ -23,7 +23,7 @@ function Alerts() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/medicines/alerts",
+        "http://noor-e-madina-medical-backend.onrender.com/api/medicines/alerts",
         {
           headers: {
             Authorization: `Bearer ${token}`,

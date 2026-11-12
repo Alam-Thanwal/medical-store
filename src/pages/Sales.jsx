@@ -23,7 +23,7 @@ function Sales() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/bills",
+        "http://noor-e-madina-medical-backend.onrender.com/api/bills",
         {
           headers: {
             Authorization: `Bearer ${token}`,

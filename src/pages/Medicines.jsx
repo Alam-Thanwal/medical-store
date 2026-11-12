@@ -36,7 +36,7 @@ function Medicines() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/medicines",
+        "http://noor-e-madina-medical-backend.onrender.com/api/medicines",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -141,8 +141,8 @@ function Medicines() {
       const token = localStorage.getItem("token");
 
       const url = editingMedicine
-        ? `http://localhost:5000/api/medicines/${editingMedicine._id}`
-        : "http://localhost:5000/api/medicines";
+        ? `http://noor-e-madina-medical-backend.onrender.com/api/medicines/${editingMedicine._id}`
+        : "http://noor-e-madina-medical-backend.onrender.com/api/medicines";
 
       const method = editingMedicine ? "PUT" : "POST";
 
@@ -223,7 +223,7 @@ function Medicines() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/medicines/${id}`,
+        `http://noor-e-madina-medical-backend.onrender.com/api/medicines/${id}`,
         {
           method: "DELETE",
 

@@ -52,7 +52,7 @@ function Dashboard() {
       // =========================
 
       const medicinesResponse = await fetch(
-        "http://localhost:5000/api/medicines",
+        "http://noor-e-madina-medical-backend.onrender.com/api/medicines",
         {
           headers,
         }
@@ -76,7 +76,7 @@ function Dashboard() {
       // =========================
 
       const alertsResponse = await fetch(
-        "http://localhost:5000/api/medicines/alerts",
+        "http://noor-e-madina-medical-backend.onrender.com/api/medicines/alerts",
         {
           headers,
         }
@@ -107,7 +107,7 @@ function Dashboard() {
       // =========================
 
       const billsResponse = await fetch(
-        "http://localhost:5000/api/bills",
+        "http://noor-e-madina-medical-backend.onrender.com/api/bills",
         {
           headers,
         }

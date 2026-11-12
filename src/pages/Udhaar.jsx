@@ -20,7 +20,7 @@ function Udhaar() {
   const [historyLoading, setHistoryLoading] = useState(false);
   const [historyError, setHistoryError] = useState("");
 
-  const API = "http://localhost:5000/api/bills";
+  const API = "http://noor-e-madina-medical-backend.onrender.com/api/bills";
   const token = localStorage.getItem("token");
 
   // Fetch all bills
