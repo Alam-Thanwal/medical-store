@@ -34,7 +34,7 @@ function Billing() {
       setLoading(true);
 
       const response = await fetch(
-        "http://noor-e-madina-medical-backend.onrender.com/api/medicines",
+        "https://noor-e-madina-medical-backend.onrender.com/api/medicines",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -231,7 +231,7 @@ function Billing() {
       };
 
       const response = await fetch(
-        "http://noor-e-madina-medical-backend.onrender.com/api/bills",
+        "https://noor-e-madina-medical-backend.onrender.com/api/bills",
         {
           method: "POST",
 

@@ -23,7 +23,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://noor-e-madina-medical-backend.onrender.com/api/auth/login",
+        "https://noor-e-madina-medical-backend.onrender.com/api/auth/login",
         {
           method: "POST",
           headers: {
